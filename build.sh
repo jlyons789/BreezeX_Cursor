@@ -33,6 +33,7 @@ declare -A names
 names["BreezeX-Dark"]=$(with_version "Extended KDE Dark")
 names["BreezeX-Black"]=$(with_version "Extended KDE Black")
 names["BreezeX-Light"]=$(with_version "Extended KDE Light")
+names["BreezeX-Red"]=$(with_version "Extended KDE Red")
 
 # Cleanup old builds
 rm -rf themes bin

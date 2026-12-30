@@ -1,3 +1,33 @@
+> **Fork Notice (GPL-3.0):** Modified Dec 2026 to add the `BreezeX-Red` variant (dark charcoal fill `#1E1E1E`, red outline `#FF2A2A`, dual outer halo and centered inner ember glow via `scripts/apply_red_glow.py`) and cherry-picked the pixel-alignment sizing fix (`709f4c5`).
+
+---
+
+## BreezeX-Red Preview
+
+![BreezeX-Red Preview](assets/breezex-red-preview.png)
+
+## Building `BreezeX-Red` from Source
+
+```bash
+# 1. Install the patched clickgen inside a venv
+python3 -m venv .venv
+source .venv/bin/activate
+pip install git+https://github.com/walldmtd/clickgen.git
+
+# 2. Render PNGs from SVG sources
+npm install
+npm run render
+
+# 3. Apply the dual outer neon halo + centered inner ember glow
+python3 scripts/apply_red_glow.py
+
+# 4. Compile only BreezeX-Red (or run 'npm run build' for all variants)
+ctgen configs/x.build.toml -p x11 -d bitmaps/BreezeX-Red -n BreezeX-Red -c "Extended KDE Red (v2.0.1) XCursors"
+
+# 5. Install locally
+sudo cp -r themes/BreezeX-Red /usr/share/icons/
+```
+
 # BreezeX Cursor
 
 Extended KDE cursor, Highly inspired on **KDE Breeze** for `Windows` and `Linux` with _HiDPi Support_ .
@@ -5,8 +35,6 @@ Extended KDE cursor, Highly inspired on **KDE Breeze** for `Windows` and `Linux`
 #### Extended!?
 
 BreezeX Cursor is an independent project that supports more XCursor sizes and also offers compatibility with Windows. BreezeX provides more cursor options than the standard Breeze Cursor and allows for customization of colors and cursor sizes using powerful open-source tools.
-
-[![build](https://github.com/ful1e5/BreezeX_Cursor/actions/workflows/build.yml/badge.svg)](https://github.com/ful1e5/BreezeX_Cursor/actions/workflows/build.yml)
 
 ## Notes
 

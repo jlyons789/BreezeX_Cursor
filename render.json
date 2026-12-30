@@ -22,5 +22,13 @@
       { "match": "#00FF00", "replace": "#FFFFFF" },
       { "match": "#0000FF", "replace": "#4D4D4D" }
     ]
+  },
+  "BreezeX-Red": {
+    "dir": "svg",
+    "out": "bitmaps/BreezeX-Red",
+    "colors": [
+      { "match": "#00FF00", "replace": "#1E1E1E" },
+      { "match": "#0000FF", "replace": "#FF2A2A" }
+    ]
   }
 }
