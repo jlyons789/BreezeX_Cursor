@@ -2,6 +2,11 @@
 
 ---
 
+## BreezeX-Red Preview
+
+![BreezeX-Red Preview](assets/breezex-red-preview.png)
+
+
 # BreezeX Cursor
 
 Extended KDE cursor, Highly inspired on **KDE Breeze** for `Windows` and `Linux` with _HiDPi Support_ .
