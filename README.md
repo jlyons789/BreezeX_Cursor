@@ -1,3 +1,7 @@
+> **Fork Notice (GPL-3.0):** Modified Dec 2026 to add the `BreezeX-Red` variant (dark charcoal fill `#1E1E1E`, red outline `#FF2A2A`, dual outer halo and centered inner ember glow via `scripts/apply_red_glow.py`) and cherry-picked the pixel-alignment sizing fix (`709f4c5`).
+
+---
+
 # BreezeX Cursor
 
 Extended KDE cursor, Highly inspired on **KDE Breeze** for `Windows` and `Linux` with _HiDPi Support_ .
